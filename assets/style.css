@@ -26,7 +26,7 @@ section{padding-bottom:80px}
 .card{padding:28px}.card b{font:800 44px Inter;color:var(--mv-teal);border-bottom:4px solid var(--mv-coral);font-variant-numeric:tabular-nums}
 h3{font:400 26px/1.15 Anton;text-transform:uppercase;color:#fff;margin:18px 0 8px;letter-spacing:.5px}
 .card p,.post p{color:var(--mv-muted);margin:0}
-.plats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.plats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .plat{padding:24px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:.2s}
 .plat span{font:400 26px Anton;color:#fff;text-transform:uppercase}.plat small{color:var(--mv-muted);font-weight:600}
 .plat:hover,.post:hover{border-color:var(--mv-teal);transform:translateY(-3px)}
@@ -39,9 +39,10 @@ h3{font:400 26px/1.15 Anton;text-transform:uppercase;color:#fff;margin:18px 0 8p
 footer{border-top:1px solid rgba(30,216,196,.2);padding-top:30px;padding-bottom:40px;font-size:14px}
 .disc{color:var(--mv-paper);max-width:860px}.disc strong{color:var(--mv-coral)}
 @media(max-width:900px){.grid3{grid-template-columns:1fr}.plats{grid-template-columns:1fr 1fr}nav{display:none}.hero{padding-top:40px;padding-bottom:60px}}
+/* 4 karo: URL tek satır sığana kadar 2x2, sonra dört eşit sütun */
+@media(max-width:1120px){.plats{grid-template-columns:1fr 1fr}}
 /* mobil taşma düzeltmesi */
 html,body{overflow-x:hidden;max-width:100%}
-.grid3,.plats{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
 .grid3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .plat,.card,.post{min-width:0}.plat small,.post h3,h1{overflow-wrap:anywhere}
 @media(max-width:600px){.plats{grid-template-columns:1fr}.wrap{padding:0 18px}}
