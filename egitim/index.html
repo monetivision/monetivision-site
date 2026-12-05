@@ -5,33 +5,53 @@
 <title>Temel Eğitim Seti · Monetivision</title>
 <meta name="description" content="Grafiklerin Dili ve Rakamların Dili: teknik ve temel analize giriş için ücretsiz iki cilt. E-posta ile indirilir. Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.">
 <meta property="og:title" content="Temel Eğitim Seti · Monetivision"><meta property="og:image" content="https://www.monetivision.com/assets/banner.jpg">
-<link rel="icon" href="/assets/logo-m.jpg"><link rel="apple-touch-icon" href="/assets/logo-m.jpg"><link rel="stylesheet" href="/assets/tokens.css"><link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo-m.jpg"><link rel="apple-touch-icon" href="/assets/logo-m.jpg">
+<link rel="preload" href="/assets/fonts/ysabeau-office-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ysabeau-office-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css"><link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<header class="nav wrap">
-  <a class="brand" href="/"><img src="/assets/logo-m.jpg" alt="Monetivision logosu"><span>MONETIVISION</span></a>
-  <nav><a href="/">Ana sayfa</a><a href="/egitim/" aria-current="page">Eğitim</a><a href="/#yazilar">Yazılar</a></nav>
+<header class="navbar">
+  <div class="pill">
+    <a class="brand" href="/"><img src="/assets/logo-m.jpg" alt="Monetivision logosu"><span>MONETIVISION</span></a>
+    <nav>
+      <a href="/">Ana sayfa</a>
+      <a href="/egitim/" aria-current="page">Eğitim</a>
+      <a href="/#yazilar">Yazılar</a>
+    </nav>
+    <a class="bt" href="https://monetivision.substack.com" target="_blank" rel="noopener">Bültene abone ol</a>
+  </div>
 </header>
+<div class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Ücretsiz</p>
+    <h1>Temel Eğitim Seti</h1>
+    <p class="lead">Fiyat grafiklerini ve şirket rakamlarını okumaya yeni başlayanlar için iki cilt. İkisi de ücretsizdir. E-posta adresinizle kaydolunca indirebilirsiniz.</p>
+  </div>
+</div>
 <main>
 <section class="wrap page">
-  <p class="pill">Ücretsiz</p>
-  <h1>Temel Eğitim Seti</h1>
-  <p class="lead">Fiyat grafiklerini ve şirket rakamlarını okumaya yeni başlayanlar için iki cilt. İkisi de ücretsizdir. E-posta adresinizle kaydolunca indirebilirsiniz.</p>
   <div class="edu-layout">
-    <div class="vols">
-      <article class="card">
-        <b>01</b>
-        <h3>Grafiklerin dili</h3>
-        <p>Cilt 1 · teknik analize giriş · 56 sayfa. Fiyat grafiklerini okumaya ilk adım: grafik türleri, trendler, formasyonlar ve temel göstergeler.</p>
+    <div class="vol-rows">
+      <article class="vol-row">
+        <div class="big">56<small>sayfa</small></div>
+        <div>
+          <h3>Grafiklerin dili</h3>
+          <p>Cilt 1 · teknik analize giriş · 56 sayfa. Fiyat grafiklerini okumaya ilk adım: grafik türleri, trendler, formasyonlar ve temel göstergeler.</p>
+        </div>
       </article>
-      <article class="card">
-        <b>02</b>
-        <h3>Rakamların dili</h3>
-        <p>Cilt 2 · temel analize giriş · 52 sayfa. Ekonomiyi ve şirketleri okumaya ilk adım: ekonomik göstergeler, finansal tablolar ve temel oranlar.</p>
+      <article class="vol-row">
+        <div class="big">52<small>sayfa</small></div>
+        <div>
+          <h3>Rakamların dili</h3>
+          <p>Cilt 2 · temel analize giriş · 52 sayfa. Ekonomiyi ve şirketleri okumaya ilk adım: ekonomik göstergeler, finansal tablolar ve temel oranlar.</p>
+        </div>
       </article>
-      <article class="card">
-        <h3 class="tight">Kimler için</h3>
-        <p>Grafik veya tablo okumaya yeni başlayanlar. Terimler ilk kez geçiyorsa da sade bir dille takip edilir. Kayıt yeterlidir.</p>
+      <article class="vol-row text">
+        <div>
+          <h3>Kimler için</h3>
+          <p>Grafik veya tablo okumaya yeni başlayanlar. Terimler ilk kez geçiyorsa da sade bir dille takip edilir. Kayıt yeterlidir.</p>
+        </div>
       </article>
     </div>
     <form id="abone" class="signup" action="https://monetivision.substack.com/api/v1/free?nojs=true" method="post" target="_blank" accept-charset="UTF-8">
@@ -54,18 +74,29 @@
         <input id="kvkk" type="checkbox" required aria-describedby="kvkk-ozet">
         <label for="kvkk">E-posta adresimin, Temel Eğitim Seti'ni iletmek ve Monetivision bültenini göndermek amacıyla işlenmesini ve bu amaçla yurt dışındaki Substack'e aktarılmasını kabul ediyorum.</label>
       </div>
-      <button class="btn primary" type="submit">Kaydol ve seti aç</button>
+      <button class="bt" type="submit">Kaydol ve seti aç</button>
       <p class="fine">Kayıt Substack'e iletilir. Ardından indirme sayfası açılır.</p>
       <noscript><p class="fine">Form yeni sekmede gönderilir. Ardından <a href="/egitim/indir/">indirme sayfasına</a> geçin.</p></noscript>
     </form>
-    <iframe name="substack-kayit" title="Substack kayıt sonucu" hidden></iframe>
   </div>
+  <iframe name="substack-kayit" title="Substack kayıt sonucu" hidden></iframe>
   <p class="signoff">«Bilgilendirme amaçlıdır. Yatırım tavsiyesi değildir.»</p>
 </section>
 </main>
-<footer class="wrap">
-  <p class="disc"><strong>Yasal uyarı:</strong> Monetivision'daki içerikler yalnızca bilgilendirme amaçlıdır, <strong>yatırım tavsiyesi değildir</strong>. Burada yer alan bilgi, yorum ve tavsiyeler 6362 sayılı Sermaye Piyasası Kanunu kapsamında yatırım danışmanlığı niteliği taşımaz. Yatırım kararlarınızı kendi araştırmanıza ve yetkili kuruluşlardan alacağınız danışmanlığa dayandırın.</p>
-  <p class="muted">© <span id="y"></span> Monetivision · www.monetivision.com</p>
+<div class="close">
+  <div class="wrap">
+    <h2>Bülten</h2>
+    <div>
+      <p>YouTube'da belgesel, Instagram'da Reels, X'te güncel radar, Substack'te derin analiz.</p>
+      <a class="bt" href="https://monetivision.substack.com" target="_blank" rel="noopener">Bültene abone ol</a>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <p><strong class="warn">Yasal uyarı:</strong> Monetivision'daki içerikler yalnızca bilgilendirme amaçlıdır, <strong>yatırım tavsiyesi değildir</strong>. Burada yer alan bilgi, yorum ve tavsiyeler 6362 sayılı Sermaye Piyasası Kanunu kapsamında yatırım danışmanlığı niteliği taşımaz. Yatırım kararlarınızı kendi araştırmanıza ve yetkili kuruluşlardan alacağınız danışmanlığa dayandırın.</p>
+    <p class="r">© <span id="y"></span> Monetivision<br>www.monetivision.com</p>
+  </div>
 </footer>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
