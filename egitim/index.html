@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Temel Eğitim Seti · Monetivision</title>
+<meta name="description" content="Grafiklerin Dili ve Rakamların Dili: teknik ve temel analize giriş için ücretsiz iki cilt. E-posta ile indirilir. Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.">
+<meta property="og:title" content="Temel Eğitim Seti · Monetivision"><meta property="og:image" content="https://www.monetivision.com/assets/banner.jpg">
+<link rel="icon" href="/assets/logo-m.jpg"><link rel="apple-touch-icon" href="/assets/logo-m.jpg"><link rel="stylesheet" href="/assets/tokens.css"><link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="nav wrap">
+  <a class="brand" href="/"><img src="/assets/logo-m.jpg" alt="Monetivision logosu"><span>MONETIVISION</span></a>
+  <nav><a href="/">Ana sayfa</a><a href="/egitim/" aria-current="page">Eğitim</a><a href="/#yazilar">Yazılar</a></nav>
+</header>
+<main>
+<section class="wrap page">
+  <p class="pill">Ücretsiz</p>
+  <h1>Temel Eğitim Seti</h1>
+  <p class="lead">Fiyat grafiklerini ve şirket rakamlarını okumaya yeni başlayanlar için iki cilt. İkisi de ücretsizdir. E-posta adresinizle kaydolunca indirebilirsiniz.</p>
+  <div class="edu-layout">
+    <div class="vols">
+      <article class="card">
+        <b>01</b>
+        <h3>Grafiklerin dili</h3>
+        <p>Cilt 1 · teknik analize giriş · 55 sayfa. Fiyat grafiklerini okumaya ilk adım: grafik türleri, trendler, formasyonlar ve temel göstergeler.</p>
+      </article>
+      <article class="card">
+        <b>02</b>
+        <h3>Rakamların dili</h3>
+        <p>Cilt 2 · temel analize giriş · 50 sayfa. Ekonomiyi ve şirketleri okumaya ilk adım: ekonomik göstergeler, finansal tablolar ve temel oranlar.</p>
+      </article>
+      <article class="card">
+        <h3 class="tight">Kimler için</h3>
+        <p>Grafik veya tablo okumaya yeni başlayanlar. Terimler ilk kez geçiyorsa da sade bir dille takip edilir. Kayıt yeterlidir.</p>
+      </article>
+    </div>
+    <form id="abone" class="signup" action="https://monetivision.substack.com/api/v1/free?nojs=true" method="post" target="_blank" accept-charset="UTF-8">
+      <h2>Seti e-posta ile alın</h2>
+      <p class="hint">Adresiniz Monetivision bültenine kaydolur. Kayıt, Substack üzerinden alınır.</p>
+      <label class="lbl" for="eposta">E-posta</label>
+      <input id="eposta" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="320" placeholder="adiniz@posta.com">
+      <input type="hidden" name="first_url" value="">
+      <input type="hidden" name="first_referrer" value="">
+      <input type="hidden" name="current_url" value="">
+      <input type="hidden" name="current_referrer" value="">
+      <input type="hidden" name="first_session_url" value="">
+      <input type="hidden" name="first_session_referrer" value="">
+      <input type="hidden" name="referral_code" value="">
+      <input type="hidden" name="source" value="embed">
+      <input type="hidden" name="referring_pub_id" value="">
+      <input type="hidden" name="additional_referring_pub_ids" value="">
+      <p id="kvkk-ozet" class="fine">Yalnızca e-posta adresiniz alınır. Veri sorumlusu Monetivision (Ömer). Amaç, eğitim setini ve Monetivision bültenini göndermektir. Adres yurt dışındaki Substack'te tutulur ve abonelikten çıkana kadar saklanır. <a href="/kvkk/">Aydınlatma metni</a></p>
+      <div class="consent">
+        <input id="kvkk" type="checkbox" required aria-describedby="kvkk-ozet">
+        <label for="kvkk">E-posta adresimin, Temel Eğitim Seti'ni iletmek ve Monetivision bültenini göndermek amacıyla işlenmesini ve bu amaçla yurt dışındaki Substack'e aktarılmasını kabul ediyorum.</label>
+      </div>
+      <button class="btn primary" type="submit">Kaydol ve seti aç</button>
+      <p class="fine">Kayıt Substack'e iletilir. Ardından indirme sayfası açılır.</p>
+      <noscript><p class="fine">Form yeni sekmede gönderilir. Ardından <a href="/egitim/indir/">indirme sayfasına</a> geçin.</p></noscript>
+    </form>
+    <iframe name="substack-kayit" title="Substack kayıt sonucu" hidden></iframe>
+  </div>
+  <p class="signoff">«Bilgilendirme amaçlıdır. Yatırım tavsiyesi değildir.»</p>
+</section>
+</main>
+<footer class="wrap">
+  <p class="disc"><strong>Yasal uyarı:</strong> Monetivision'daki içerikler yalnızca bilgilendirme amaçlıdır, <strong>yatırım tavsiyesi değildir</strong>. Burada yer alan bilgi, yorum ve tavsiyeler 6362 sayılı Sermaye Piyasası Kanunu kapsamında yatırım danışmanlığı niteliği taşımaz. Yatırım kararlarınızı kendi araştırmanıza ve yetkili kuruluşlardan alacağınız danışmanlığa dayandırın.</p>
+  <p class="muted">© <span id="y"></span> Monetivision · www.monetivision.com</p>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+(function(){
+  var form=document.getElementById('abone');
+  var href=location.href;
+  ['first_url','current_url','first_session_url'].forEach(function(name){
+    var el=form.querySelector('[name="'+name+'"]');
+    if(el) el.value=href;
+  });
+  var ref=form.querySelector('[name="current_referrer"]');
+  if(ref) ref.value=document.referrer||'';
+  form.target='substack-kayit';
+  var email=document.getElementById('eposta');
+  var box=document.getElementById('kvkk');
+  var frame=document.querySelector('iframe[name="substack-kayit"]');
+  var pending=false;
+  function clear(el){el.setCustomValidity('');}
+  function messages(){
+    clear(email);
+    clear(box);
+    if(email.validity.valueMissing) email.setCustomValidity('E-posta adresinizi yazın.');
+    else if(email.validity.typeMismatch) email.setCustomValidity('Geçerli bir e-posta adresi yazın.');
+    if(!box.checked) box.setCustomValidity('Devam etmek için açık rıza kutusunu işaretleyin.');
+  }
+  email.addEventListener('input',function(){clear(email);});
+  box.addEventListener('change',function(){clear(box);});
+  form.querySelector('button[type=submit]').addEventListener('click',messages);
+  email.addEventListener('keydown',function(e){if(e.key==='Enter')messages();});
+  function go(){
+    if(!pending) return;
+    pending=false;
+    location.href='/egitim/indir/';
+  }
+  form.addEventListener('submit',function(){
+    pending=true;
+    window.setTimeout(go,2500);
+  });
+  if(frame) frame.addEventListener('load',go);
+})();
+</script>
+</body>
+</html>

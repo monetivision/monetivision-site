@@ -61,3 +61,45 @@ html,body{overflow-x:hidden;max-width:100%}
 .hero h1,.hero h1 em{line-height:1.18;padding-top:.06em}
 .btn.wide{display:block;text-align:center;width:min(100%,420px);padding:18px 26px;font-size:17px}
 @media(max-width:600px){.btn.wide{width:100%}}
+/* Temel Eğitim Seti */
+.card b.word{font-size:30px;letter-spacing:0;line-height:1.05;display:inline-block}
+.card p.edu-more{margin-top:18px}
+.signoff{margin:28px 0 0;color:var(--mv-muted);font-size:15px}
+.page{padding-top:28px}
+.page h1{font-size:clamp(36px,6vw,68px);line-height:1.12;padding-top:.06em}
+nav a[aria-current="page"]{color:var(--mv-teal)}
+.page h1.doc{font-size:clamp(32px,5vw,52px)}
+.edu-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:28px;align-items:start}
+.vols{display:grid;gap:16px}
+.card h3.tight{margin-top:0}
+.signup{background:var(--mv-panel);border:1px solid rgba(22,230,198,.28);border-radius:16px;padding:28px;position:sticky;top:16px}
+.signup h2{font:400 32px/1.1 Anton;text-transform:uppercase;color:#fff;margin:0 0 8px;letter-spacing:.5px}
+.signup .hint{color:var(--mv-muted);margin:0 0 18px;font-size:15px}
+.signup .lbl{display:block;font:600 13px Oswald;letter-spacing:2px;text-transform:uppercase;color:var(--mv-teal);margin-bottom:8px}
+.signup input[type=email]{width:100%;padding:14px 16px;border-radius:10px;border:1px solid rgba(22,230,198,.35);background:#0B0F10;color:#fff;font:500 16px/1.4 Inter,system-ui,sans-serif}
+.signup input[type=email]:focus-visible{outline:2px solid var(--mv-teal);outline-offset:2px}
+.signup input:-webkit-autofill{-webkit-text-fill-color:#fff;box-shadow:0 0 0 1000px #0B0F10 inset}
+.fine{font-size:14px;color:var(--mv-muted);margin:14px 0}
+.fine a{font-weight:600}
+.consent{display:flex;gap:12px;align-items:flex-start;margin:0 0 18px;font-size:14.5px;line-height:1.45;color:var(--mv-paper)}
+.consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--mv-gold);flex:none}
+button.btn{border:0;cursor:pointer;width:100%}
+.prose{max-width:760px}
+.prose p,.prose li{color:var(--mv-paper)}
+.prose h2{margin-top:34px}
+.prose ul,.prose ol{margin:0;padding-left:1.2em}
+.prose li{margin:8px 0}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dl .btn{display:inline-block;width:auto;margin-top:18px}
+.back{margin-top:8px}
+@media(max-width:800px){
+  .edu-layout,.dl-grid{grid-template-columns:1fr}
+  .signup{position:static}
+  .dl .btn{display:block;width:100%;text-align:center}
+}
+@media(max-width:1040px){nav a{margin-left:16px;letter-spacing:1px}}
+@media(max-width:900px){
+  .nav{flex-wrap:wrap;align-items:flex-start;row-gap:10px}
+  nav{display:flex;flex-wrap:wrap;gap:8px 14px;width:100%}
+  nav a{margin-left:0}
+}
