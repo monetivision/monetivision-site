@@ -419,3 +419,4 @@ footer .r{text-align:right}
   .hero h1{font-size:44px}
   .big{font-size:96px}
 }
+footer .r a{color:inherit;text-decoration:underline;text-underline-offset:3px}
