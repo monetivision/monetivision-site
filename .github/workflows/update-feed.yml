@@ -2,8 +2,7 @@ name: Substack akışını güncelle
 on:
   schedule: [{cron: "0 */6 * * *"}]
   workflow_dispatch:
-  push:
-    branches: [main, cursor/remove-telegram-refresh-feed-a490]
+  push: {branches: [main]}
   pull_request:
 permissions: {contents: write}
 jobs:

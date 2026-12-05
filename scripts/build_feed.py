@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Substack -> data/articles.json (yalnız standart kütüphane).
 
-GitHub Actions IP'leri *.substack.com üstünde Cloudflare 403 alıyor. Eski betik
-bu hatada çıkış 0 verdiği için iş akışı yeşil kalıp dosyayı güncellemiyordu.
-Sıra: yayın RSS'i, arşiv API'si, sonra aynı RSS'i Actions IP'sinden çıkmadan
-okuyan rss2json. Hepsi başarısızsa çıkış kodu 1; mevcut dosyaya dokunulmaz.
+Actions'ta bot gibi görünen User-Agent Cloudflare 403 alıyordu. Eski betik bu
+hatada çıkış 0 verdiği için iş yeşil kalıp dosya bayat kalıyordu. İstek gerçek
+bir Chrome User-Agent'ı ile gider. O da 403 olursa arşiv API'si, o da olmazsa
+rss2json denenir. Hepsi başarısızsa çıkış kodu 1; mevcut dosyaya dokunulmaz.
 """
 import html, json, re, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
