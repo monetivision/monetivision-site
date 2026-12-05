@@ -92,10 +92,28 @@ button.btn{border:0;cursor:pointer;width:100%}
 .dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .dl .btn{display:inline-block;width:auto;margin-top:18px}
 .back{margin-top:8px}
+.levels{margin-top:48px}
+.path{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:0;padding:0}
+.step{position:relative;background:var(--mv-panel);border:1px solid rgba(22,230,198,.28);border-radius:16px;padding:22px 22px 24px;min-width:0}
+.step h3{margin-top:12px}
+.step .mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--mv-teal);color:var(--mv-ink);font:700 18px Oswald}
+.step-price{margin:10px 0 0;font:600 22px Oswald;letter-spacing:1px;color:var(--mv-gold)}
+.step-note{margin:8px 0 0;color:var(--mv-muted);font-size:15px}
+.step .badge{display:inline-block;margin:16px 0 0;border-radius:99px;padding:4px 12px;font:600 12px Oswald;letter-spacing:1.5px;text-transform:uppercase}
+.step .badge.open{background:var(--mv-teal);color:var(--mv-ink)}
+.step .badge.soon{color:var(--mv-gold);border:1px solid var(--mv-gold);background:transparent}
+.step.soon{border-color:rgba(224,164,58,.5)}
+.step.soon .mark{background:transparent;color:var(--mv-gold);border:1.5px solid var(--mv-gold)}
+.step.locked{opacity:.62;border-color:rgba(138,163,160,.28);background:#0e1416}
+.step.locked .step-price{color:var(--mv-muted)}
+.lock{display:block;width:28px;height:28px;color:var(--mv-muted)}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-28px;top:50%;transform:translateY(-50%);color:var(--mv-teal);font:600 22px Oswald;line-height:1}
 @media(max-width:800px){
-  .edu-layout,.dl-grid{grid-template-columns:1fr}
+  .edu-layout,.dl-grid,.path{grid-template-columns:1fr}
   .signup{position:static}
   .dl .btn{display:block;width:100%;text-align:center}
+  .path{gap:40px}
+  .step:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-32px;transform:translateX(-50%) rotate(90deg)}
 }
 @media(max-width:1040px){nav a{margin-left:16px;letter-spacing:1px}}
 @media(max-width:900px){
