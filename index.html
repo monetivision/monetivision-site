@@ -119,9 +119,9 @@ fetch('data/articles.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   const href=a=>/^https:\/\//.test(a.link)?a.link:'#';
   const feat=items[0];
   const img=feat.image?`<img loading="lazy" src="${esc(feat.image)}" alt="">`:'';
-  const rest=items.slice(1).map(a=>`<a href="${esc(href(a))}" target="_blank" rel="noopener"><div><time>${esc(when(a.date))}</time><h4>${esc(a.title)}</h4><p>${esc(a.summary)}</p></div><span aria-hidden="true">→</span></a>`).join('');
+  const rest=items.slice(1).map(a=>`<a href="${esc(href(a))}" target="_blank" rel="noopener"><div><h4>${esc(a.title)}</h4><p>${esc(a.summary)}</p></div><span aria-hidden="true">→</span></a>`).join('');
   el.className='an';
-  el.innerHTML=`<a class="feat" href="${esc(href(feat))}" target="_blank" rel="noopener">${img}<time>${esc(when(feat.date))}</time><h3>${esc(feat.title)}</h3><p>${esc(feat.summary)}</p></a>${rest?`<div class="list">${rest}</div>`:''}`;
+  el.innerHTML=`<a class="feat" href="${esc(href(feat))}" target="_blank" rel="noopener">${img}<h3>${esc(feat.title)}</h3><p>${esc(feat.summary)}</p></a>${rest?`<div class="list">${rest}</div>`:''}`;
 }).catch(()=>{document.getElementById('articles').innerHTML='<p class="muted">Yazılar şu an yüklenemedi. <a href="https://monetivision.substack.com">Substack\'te oku →</a></p>'});
 </script>
 </body>
