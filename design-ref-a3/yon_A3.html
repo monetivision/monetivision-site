@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yön A3 · Satin, koyu mod (Ysabeau Office) · Monetivision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ysabeau+Office:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+<style>
+:root{/* A3 dark mode: live-site palette, ink base */
+--bg:#0B0F10;--bg2:#121B1D;--paper:#EAF6F4;--ink:#0B0F10;--mute:#8AA3A0;--bronze:#16E6C6;--gold:#16E6C6;--teal:#16E6C6;--dark:#0B0F10;--line:rgba(234,246,244,.14);--line-strong:rgba(234,246,244,.35);--gold-acc:#E0A43A;--coral:#FF6B5B;--panel:#121B1D;--deep:#0E6B62;--white:#FFFFFF;--close:#0C201F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{background:var(--bg);color:var(--paper);font:400 20px/1.5 'Ysabeau Office',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.eyebrow{font:600 13px/1 'Ysabeau Office';letter-spacing:.2em;text-transform:uppercase;color:var(--bronze)}
+/* nav */
+.navbar{position:absolute;top:18px;left:0;right:0;z-index:5}
+.pill{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 12px;border-radius:999px;background:rgba(18,27,29,.55);border:1px solid rgba(224,164,58,.55);backdrop-filter:blur(10px);color:#EAF6F4}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px 'Ysabeau Office';letter-spacing:.14em}
+.brand img{width:34px;height:34px;border-radius:50%}
+.pill nav{display:flex;gap:34px;font:500 16px 'Ysabeau Office'}
+.pill nav a:hover{color:var(--teal)}
+.bt{display:inline-block;padding:11px 22px;border-radius:999px;background:var(--teal);color:var(--ink);font:700 15px 'Ysabeau Office';letter-spacing:.02em;border:1px solid var(--teal)}
+.bt.line{background:none;color:inherit;border:1px solid currentColor}
+/* hero */
+.hero{position:relative;background:#0B0F10 url(assets/satin-brand.svg) center/cover;color:#FFFFFF;min-height:760px;display:flex;align-items:flex-end}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,rgba(11,15,16,.82))}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:84px;display:grid;grid-template-columns:1.6fr 1fr;gap:60px;align-items:end}
+.hero .eyebrow{text-shadow:0 1px 8px #000}.hero h1{font:500 clamp(46px,6.6vw,104px)/.98 'Ysabeau Office';letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero .side p{font-size:21px;line-height:1.45;color:#EAF6F4;margin-bottom:26px;max-width:430px}
+.hero .side .row{display:flex;gap:12px;flex-wrap:wrap}
+/* sections */
+section{padding:112px 0 0}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:60px}
+.split h2{font:500 clamp(38px,4.4vw,62px)/1.02 'Ysabeau Office';letter-spacing:-.02em;margin-top:18px;color:var(--white)}
+.items{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:30px 0 32px;border-bottom:1px solid var(--line);position:relative}
+.item:before{content:"";position:absolute;top:-1px;left:0;width:44px;height:2px;background:var(--bronze)}
+.item .n{font:300 44px/1 'Ysabeau Office';color:var(--bronze);font-variant-numeric:lining-nums}
+.item h3{font:600 28px/1.1 'Ysabeau Office';letter-spacing:-.01em;margin-bottom:8px;color:var(--white)}
+.item p{color:var(--mute);max-width:560px}
+/* education band */
+.edu{background:var(--panel);margin-top:112px;padding:104px 0 112px;border-top:1px solid rgba(22,230,198,.22);border-bottom:1px solid rgba(22,230,198,.22)}
+.edu .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.edu h2{font:500 clamp(40px,5vw,72px)/1 'Ysabeau Office';letter-spacing:-.025em;margin-top:18px;color:var(--white)}
+.edu .head p{max-width:420px;color:var(--mute)}
+.vols{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line-strong)}
+.vol{padding:32px 34px 36px 0;border-right:1px solid var(--line)}
+.vol+.vol{padding-left:34px}.vol:last-child{border-right:0;padding-right:0}
+.vol .big{font:300 clamp(96px,11vw,168px)/.85 'Ysabeau Office';letter-spacing:-.04em;color:var(--white)}
+.vol .big small{font:600 13px 'Ysabeau Office';letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);margin-left:12px}
+.vol h3{font:600 30px/1.1 'Ysabeau Office';margin:22px 0 8px;color:var(--white)}
+.vol p{color:var(--mute);font-size:19px}
+.vol.cta{display:flex;flex-direction:column;justify-content:space-between}
+.vol.cta .free{font:500 44px/1 'Ysabeau Office';letter-spacing:-.02em;margin-top:6px;color:var(--white)}
+.vol.cta .free i{font-style:normal;color:var(--bronze)}
+/* analyses */
+.an{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;margin-top:48px}
+.feat img{width:100%;display:block;border-radius:3px;border:1px solid var(--line)}
+.feat time,.list time{font:600 13px 'Ysabeau Office';letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.feat h3{font:500 38px/1.06 'Ysabeau Office';letter-spacing:-.02em;margin:18px 0 10px;color:var(--white)}
+.feat p{color:var(--mute)}
+.list a{display:grid;grid-template-columns:1fr 28px;gap:16px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.list a:last-child{border-bottom:1px solid var(--line)}
+.list h4{font:600 23px/1.15 'Ysabeau Office';margin-top:6px;color:var(--white)}
+.list span{font:400 26px 'Ysabeau Office';color:var(--bronze);text-align:right}
+.list a:hover h4{color:var(--bronze)}
+/* platforms */
+.plats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-strong);margin-top:48px}
+.plats a{padding:28px 24px 34px;border-right:1px solid var(--line);display:block}
+.plats a:first-child{padding-left:0}.plats a:last-child{border-right:0}
+.plats b{display:block;font:500 40px/1 'Ysabeau Office';letter-spacing:-.02em;color:var(--white)}
+.plats small{display:block;color:var(--mute);margin:10px 0 18px;font-size:18px}
+.plats span{font:600 13px 'Ysabeau Office';letter-spacing:.18em;text-transform:uppercase;color:var(--bronze)}
+/* closing */
+.close{margin-top:112px;background:var(--close);color:#EAF6F4;border-top:1px solid rgba(22,230,198,.4);padding:100px 0;position:relative;overflow:hidden}
+.close:before{content:"";position:absolute;inset:0;background:url(assets/satin-brand.svg) center/cover;opacity:.35}
+.close .wrap{position:relative;display:grid;grid-template-columns:1.5fr 1fr;gap:60px;align-items:end}
+.close h2{font:500 clamp(40px,5.2vw,78px)/1 'Ysabeau Office';letter-spacing:-.025em;color:var(--white)}
+.close h2 em{font-style:normal;color:var(--teal)}
+.close p{color:#8AA3A0;margin-bottom:24px}
+footer{background:var(--ink);color:#8AA3A0;padding:48px 0 44px;font-size:16px;line-height:1.5;border-top:1px solid rgba(22,230,198,.2)}
+footer .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:60px}
+footer strong{color:var(--coral);font-weight:600}
+footer .r{text-align:right}
+@media(max-width:860px){
+ .wrap{padding:0 20px}
+ .navbar{top:12px}.pill{margin:0 12px;padding:6px 8px 6px 10px}.pill nav{display:none}.brand{font-size:15px}.bt{padding:10px 16px;font-size:14px}
+ .hero{min-height:680px}.hero .wrap{grid-template-columns:1fr;gap:28px;padding-bottom:56px}
+ .hero h1{font-size:50px}.hero .side p{font-size:19px}
+ section{padding-top:72px}.split{grid-template-columns:1fr;gap:28px}
+ .item{grid-template-columns:56px 1fr}.item .n{font-size:34px}.item h3{font-size:25px}
+ .edu{margin-top:72px;padding:64px 0 72px}.edu .head{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:36px}
+ .vols{grid-template-columns:1fr}.vol,.vol+.vol{padding:28px 0;border-right:0;border-bottom:1px solid var(--line)}
+ .vol .big{font-size:120px}.vol.cta .free{font-size:38px;margin-bottom:20px}
+ .an{grid-template-columns:1fr;gap:36px}.feat h3{font-size:31px}
+ .plats{grid-template-columns:1fr 1fr}.plats a{border-bottom:1px solid var(--line);padding:22px 12px 24px 0 !important}.plats a:nth-child(2n){border-right:0;padding-left:16px !important}.plats b{font-size:32px}.plats span{letter-spacing:.1em;white-space:nowrap}
+ .close{margin-top:72px;padding:68px 0}.close .wrap{grid-template-columns:1fr;gap:28px}
+ footer .wrap{grid-template-columns:1fr;gap:20px}footer .r{text-align:left}
+}
+</style></head><body>
+<header class="navbar"><div class="pill"><a class="brand" href="#"><img src="assets/logo-m.jpg" alt="Monetivision logosu">MONETIVISION</a>
+<nav><a href="#ne">Ne yapıyoruz</a><a href="#egitim">Eğitim</a><a href="#yazilar">Yazılar</a><a href="#platformlar">Platformlar</a></nav>
+<a class="bt" href="#">Bültene abone ol</a></div></header>
+
+<div class="hero"><div class="wrap">
+ <div><span class="eyebrow" style="color:var(--gold)">Türkçe finansal içerik · ABD hisseleri</span><h1 style="margin-top:22px">Sınırların ötesindeki şirketlere dair <em>asıl hikâyeler.</em></h1></div>
+ <div class="side"><p>Dünyanın en ilginç şirketlerini rakamlarla, kaynaklarla ve sinematik bir anlatımla Türkçe anlatıyoruz.</p>
+ <div class="row"><a class="bt" href="#">Bültene abone ol</a><a class="bt line" href="#egitim">Ücretsiz eğitim seti</a></div></div>
+</div></div>
+
+<section id="ne"><div class="wrap split">
+ <div><span class="eyebrow">Ne yapıyoruz</span><h2>Bir şirket, dört anlatım biçimi.</h2></div>
+ <div class="items">
+  <div class="item"><span class="n">01</span><div><h3>Mini belgeseller</h3><p>Bir şirketin hikâyesini, iş modelini ve rakamlarını anlatan Türkçe videolar.</p></div></div>
+  <div class="item"><span class="n">02</span><div><h3>Kısa formatlar</h3><p>Reels, Shorts ve karusellerde tek bir büyük rakam, tek bir net fikir.</p></div></div>
+  <div class="item"><span class="n">03</span><div><h3>Derin analiz</h3><p>Substack'te kaynaklı, sade ve ölçülü yazılar; X'te günlük radar.</p></div></div>
+ </div></div></section>
+
+<div class="edu" id="egitim"><div class="wrap">
+ <div class="head"><div><span class="eyebrow">Temel Eğitim Seti</span><h2>Grafiği ve tabloyu<br>okumayı öğren.</h2></div><p>Grafik ve tablo okumaya yeni başlayanlar için iki cilt. İkisi de ücretsiz; e-posta ile kaydolun, indirin.</p></div>
+ <div class="vols">
+  <div class="vol"><div class="big">56<small>sayfa</small></div><h3>Grafiklerin dili</h3><p>Teknik analize giriş. Grafik türleri, trendler, formasyonlar ve temel göstergeler.</p></div>
+  <div class="vol"><div class="big">52<small>sayfa</small></div><h3>Rakamların dili</h3><p>Temel analize giriş. Ekonomik göstergeler, finansal tablolar ve temel oranlar.</p></div>
+  <div class="vol cta"><div><span class="eyebrow">Cilt 1 + Cilt 2</span><div class="free">Tamamen <i>ücretsiz.</i></div></div><div><a class="bt" href="#">Kaydol ve seti aç →</a></div></div>
+ </div></div></div>
+
+<section id="yazilar"><div class="wrap">
+ <span class="eyebrow">Son yazılar</span>
+ <div class="an">
+  <a class="feat" href="#"><img src="assets/img/a1.jpg" alt=""><time>1 Aralık 2026</time><h3>Oklo: 3,13 milyar dolar nakit, 1,86 milyon dolar gelir — Aurora-ID sahada ne durumda?</h3><p>3. çeyrek 10-Q’su, ATM finansmanı, Aurora-ID inşaat aşamaları ve izlenecek mühendislik kapıları.</p></a>
+  <div class="list">
+   <a href="#"><div><time>10 Kasım</time><h4>Eğitim robotlarından fabrika hattına: UBTECH Robotics (HKEX: 9880)</h4></div><span>↗</span></a>
+   <a href="#"><div><time>29 Ekim</time><h4>Veri merkezleri şebekeyi zorluyor: EIA verileriyle ABD elektrik talebi</h4></div><span>↗</span></a>
+   <a href="#"><div><time>26 Ekim</time><h4>Mırıldanan şarkıdan ajan yapay zekâya: SoundHound AI (SOUN)</h4></div><span>↗</span></a>
+   <a href="#"><div><time>25 Ekim</time><h4>Rocket Lab 98. Electron görevini tamamladı: 2026’da 19. fırlatma</h4></div><span>↗</span></a>
+  </div>
+ </div></div></section>
+
+<section id="platformlar"><div class="wrap"><span class="eyebrow">Platformlar</span>
+ <div class="plats">
+  <a href="#"><b>YouTube</b><small>@Monetivision</small><span>Belgesel →</span></a>
+  <a href="#"><b>Instagram</b><small>@monetivision</small><span>Reels →</span></a>
+  <a href="#"><b>X</b><small>@Monetivision</small><span>Günlük radar →</span></a>
+  <a href="#"><b>Substack</b><small>monetivision.substack.com</small><span>Bülten →</span></a>
+ </div></div></section>
+
+<div class="close"><div class="wrap">
+ <h2>Hikâyeyi ilk sen <em>oku.</em></h2>
+ <div><p>Yeni analizler ve eğitim setleri bültende önce sana ulaşır.</p><a class="bt" href="#">Bültene abone ol</a></div>
+</div></div>
+<footer><div class="wrap"><p><strong>Yasal uyarı:</strong> Monetivision'daki içerikler yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi değildir. Burada yer alan bilgi, yorum ve tavsiyeler 6362 sayılı Sermaye Piyasası Kanunu kapsamında yatırım danışmanlığı niteliği taşımaz. Yatırım kararlarınızı kendi araştırmanıza ve yetkili kuruluşlardan alacağınız danışmanlığa dayandırın.</p><p class="r">© 2026 Monetivision<br>www.monetivision.com</p></div></footer>
+</body></html>
